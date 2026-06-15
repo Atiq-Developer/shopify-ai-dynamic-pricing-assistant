@@ -1,0 +1,10 @@
+node_modules
+.env
+backend/.env
+frontend/.env
+backend/dev.sqlite
+backend/dev.sqlite-shm
+backend/dev.sqlite-wal
+backend/dist
+frontend/dist
+.DS_Store
